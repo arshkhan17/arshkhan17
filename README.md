@@ -1,16 +1,44 @@
-## Hi there 👋
+Hey, I'm Arsh Khan 👋
 
-<!--
-**arshkhan17/arshkhan17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Developer | Computer Science Student | Future AI Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm Arsh Khan, currently learning computer science, programming, and software development. I'm focused on understanding how things work under the hood rather than simply writing code.
+
+🚀 What I'm Learning
+
+- C Programming
+- Computer Science Fundamentals
+- Harvard CS50
+- Data Structures and Algorithms
+- Python
+- Artificial Intelligence and Machine Learning
+
+🎯 My Goals
+
+- Strengthen my programming fundamentals.
+- Build real-world projects.
+- Improve problem-solving and logical thinking.
+- Explore AI, machine learning, and software engineering.
+- Document my progress through practical projects.
+
+💻 Technologies
+
+- C
+- Python (Learning)
+- Git & GitHub
+
+📌 Account Information
+
+This is my main GitHub account.
+
+My previous GitHub account was: "@seerzarvion-tech" (https://github.com/seerzarvion-tech)
+
+I've moved to this account to continue my development journey and keep my future projects organized here.
+
+---
+
+Learning. Building. Improving.
+
+One line of code at a time.
